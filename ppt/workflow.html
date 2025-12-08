@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FeedTrack - System Architecture</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@1,400;1,500;1,600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#7C3AED", // Vibrant Purple
+                        secondary: "#10B981", // Emerald Green
+                        "background-light": "#F3F4F6", // Light gray for light mode (fallback)
+                        "background-dark": "#111111", // Deep charcoal/black
+                        "surface-dark": "#1A1A1A", // Slightly lighter dark for cards
+                        "surface-light": "#FFFFFF",
+                        "border-dark": "#333333",
+                        "text-muted": "#888888",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        'xl': '0.75rem',
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #222 1px, transparent 1px), linear-gradient(to bottom, #222 1px, transparent 1px)",
+                    }
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        .node-glow:hover {
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.3);
+            border-color: rgba(124, 58, 237, 0.5);
+        }
+        .bg-grid {
+            background-size: 40px 40px;
+            mask-image: linear-gradient(to bottom, transparent, 5%, black, 95%, transparent);
+            -webkit-mask-image: linear-gradient(to bottom, transparent, 5%, black, 95%, transparent);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .spoke-line {
+            background: linear-gradient(to var(--direction), transparent, rgba(124, 58, 237, 0.5), transparent);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans min-h-screen flex flex-col overflow-hidden relative transition-colors duration-300">
+    <div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-20 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-[120px]"></div>
+        <div class="absolute inset-0 bg-grid-pattern bg-grid opacity-20 dark:opacity-30"></div>
+    </div>
+    <main class="relative z-10 flex-1 flex flex-col items-center justify-center p-8 w-full max-w-7xl mx-auto">
+        <div class="w-full mb-12 text-center">
+            <h1 class="font-display italic text-5xl lg:text-6xl text-gray-900 dark:text-white mb-4">
+                System Architecture
+            </h1>
+            <p class="text-gray-600 dark:text-text-muted max-w-2xl text-lg font-light mx-auto">
+                A robust, secure client-server model leveraging modern AI analysis for real-time institutional feedback
+                processing.
+            </p>
+        </div>
+        <div class="relative w-full max-w-4xl aspect-square lg:aspect-video flex items-center justify-center">
+            <div class="relative z-20 group w-72 h-auto transform transition-transform duration-500 hover:scale-105">
+                <div
+                    class="node-glow bg-white dark:bg-[#1E1E1E] border-2 border-primary p-6 rounded-xl shadow-[0_0_50px_rgba(124,58,237,0.2)] dark:shadow-[0_0_50px_rgba(124,58,237,0.3)] transition-all duration-300 relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-primary/20 to-transparent rounded-bl-full -mr-4 -mt-4">
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-primary text-white flex items-center justify-center shadow-lg">
+                            <span class="material-symbols-outlined">psychology</span>
+                        </div>
+                        <span class="text-xs font-mono text-primary font-bold">INTELLIGENCE</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1 text-primary">Groq AI</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">Sentiment Analysis</p>
+                    <div class="flex gap-2">
+                        <div
+                            class="text-xs text-gray-100 bg-gray-800 border border-gray-700 inline-block px-2 py-1 rounded">
+                            NLP
+                        </div>
+                        <div
+                            class="text-xs text-gray-100 bg-gray-800 border border-gray-700 inline-block px-2 py-1 rounded">
+                            Inference
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <svg class="absolute inset-0 w-full h-full pointer-events-none z-0 overflow-visible" viewBox="0 0 800 500">
+                <line class="text-primary/20" stroke="currentColor" stroke-dasharray="8 4" stroke-width="2" x1="400"
+                    x2="160" y1="250" y2="100"></line>
+                <line class="text-primary/20" stroke="currentColor" stroke-dasharray="8 4" stroke-width="2" x1="400"
+                    x2="640" y1="250" y2="100"></line>
+                <line class="text-primary/20" stroke="currentColor" stroke-dasharray="8 4" stroke-width="2" x1="400"
+                    x2="160" y1="250" y2="400"></line>
+                <line class="text-primary/20" stroke="currentColor" stroke-dasharray="8 4" stroke-width="2" x1="400"
+                    x2="640" y1="250" y2="400"></line>
+            </svg>
+            <div class="absolute top-0 left-0 lg:left-8 group w-64 translate-y-[-20%] lg:translate-y-0">
+                <div
+                    class="node-glow bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark p-5 rounded-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400">
+                            <span class="material-symbols-outlined">laptop_mac</span>
+                        </div>
+                        <span class="text-xs font-mono text-gray-400 dark:text-gray-500">CLIENT</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-1">Frontend</h3>
+                    <p class="text-sm text-gray-500 dark:text-text-muted mb-3">React + Tailwind</p>
+                    <div
+                        class="text-xs text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/10 inline-block px-2 py-1 rounded">
+                        Submission Portal
+                    </div>
+                </div>
+            </div>
+            <div class="absolute top-0 right-0 lg:right-8 group w-64 translate-y-[-20%] lg:translate-y-0">
+                <div
+                    class="node-glow bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark p-5 rounded-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 dark:text-purple-400">
+                            <span class="material-symbols-outlined">dns</span>
+                        </div>
+                        <span class="text-xs font-mono text-gray-400 dark:text-gray-500">SERVER</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-1">REST API</h3>
+                    <p class="text-sm text-gray-500 dark:text-text-muted mb-3">Node.js / Express</p>
+                    <div
+                        class="text-xs text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-900/10 inline-block px-2 py-1 rounded">
+                        Request Handling
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-0 lg:left-8 group w-64 translate-y-[20%] lg:translate-y-0">
+                <div
+                    class="node-glow bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark p-5 rounded-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600 dark:text-green-400">
+                            <span class="material-symbols-outlined">storage</span>
+                        </div>
+                        <span class="text-xs font-mono text-gray-400 dark:text-gray-500">STORAGE</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-1">MongoDB</h3>
+                    <p class="text-sm text-gray-500 dark:text-text-muted mb-3">Encrypted Clusters</p>
+                    <div
+                        class="text-xs text-green-600 dark:text-green-400 bg-green-50 dark:bg-green-900/10 inline-block px-2 py-1 rounded">
+                        Persistent Data
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 right-0 lg:right-8 group w-64 translate-y-[20%] lg:translate-y-0">
+                <div
+                    class="node-glow bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark p-5 rounded-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 dark:text-orange-400">
+                            <span class="material-symbols-outlined">dashboard</span>
+                        </div>
+                        <span class="text-xs font-mono text-gray-400 dark:text-gray-500">ADMIN</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-1">Staff Portal</h3>
+                    <p class="text-sm text-gray-500 dark:text-text-muted mb-3">Visualization Engine</p>
+                    <div
+                        class="text-xs text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-900/10 inline-block px-2 py-1 rounded">
+                        Actionable Insights
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div
+            class="mt-16 lg:mt-24 w-full flex justify-between items-center border-t border-gray-200 dark:border-border-dark pt-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+            <div class="text-xs font-mono text-gray-500 uppercase tracking-widest">Secure Infrastructure</div>
+            <div class="flex gap-8 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                    <span class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase">React</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                    <span class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase">Node</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="w-2 h-2 rounded-full bg-primary"></div>
+                    <span class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase">Groq</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                    <span class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase">Mongo</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script>
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body>
+
+</html>

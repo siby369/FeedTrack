@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FeedTrack - Technology Stack</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#a855f7", // Purple accent
+                        secondary: "#22c55e", // Green accent
+                        "background-light": "#f3f4f6", // Very light grey for light mode
+                        "background-dark": "#0f0f11", // Deep charcoal/black for dark mode
+                        "surface-dark": "#18181b", // Slightly lighter dark for cards
+                        "surface-light": "#ffffff", // White for cards in light mode
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+    <style>
+        .glow-effect {
+            background: radial-gradient(circle at center, rgba(168, 85, 247, 0.15) 0%, transparent 70%);
+        }
+
+        .glow-effect-green {
+            background: radial-gradient(circle at center, rgba(34, 197, 94, 0.15) 0%, transparent 70%);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #3f3f46;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #52525b;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans min-h-screen flex flex-col transition-colors duration-300">
+    <header class="w-full py-6 px-8 flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-white text-black flex items-center justify-center rounded-sm">
+                <span class="material-icons-round text-xl">auto_graph</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight uppercase">FeedTrack</span>
+        </div>
+        <div
+            class="flex items-center gap-4 text-xs tracking-widest text-gray-500 dark:text-gray-400 font-semibold uppercase">
+            <span>Presentation / Slide 05</span>
+        </div>
+    </header>
+    <main class="flex-grow flex flex-col items-center justify-center px-8 relative overflow-hidden">
+        <div
+            class="absolute top-0 left-1/4 w-[500px] h-[500px] glow-effect rounded-full pointer-events-none opacity-50 dark:opacity-40 mix-blend-screen">
+        </div>
+        <div
+            class="absolute bottom-0 right-1/4 w-[600px] h-[600px] glow-effect-green rounded-full pointer-events-none opacity-40 dark:opacity-30 mix-blend-screen">
+        </div>
+        <div class="w-full max-w-7xl z-10">
+            <div class="mb-12 text-center md:text-left">
+                <h2 class="text-sm font-semibold tracking-[0.2em] text-primary mb-2 uppercase">Core Infrastructure</h2>
+                <h1 class="font-display text-5xl md:text-7xl italic text-gray-900 dark:text-white leading-tight">
+                    Technology Stack
+                </h1>
+                <p class="mt-4 text-lg text-gray-600 dark:text-gray-400 max-w-2xl">
+                    Built on a modern, scalable architecture designed for real-time analytics and seamless user
+                    experience.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div
+                    class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-all duration-300 hover:shadow-lg dark:hover:shadow-primary/10">
+                    <div class="absolute top-0 right-0 p-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <span class="material-icons-round text-primary text-2xl">laptop_mac</span>
+                    </div>
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-blue-100 dark:bg-blue-900/20 flex items-center justify-center mb-4 text-blue-600 dark:text-blue-400">
+                                <span class="material-icons-round text-3xl">code</span>
+                            </div>
+                            <h3 class="text-2xl font-display italic mb-1">Frontend</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 font-mono">React + TypeScript</p>
+                        </div>
+                        <ul
+                            class="mt-6 space-y-2 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-gray-800 pt-4">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Responsive Interface</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Type Safety</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Component Architecture</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:border-green-500/50 transition-all duration-300 hover:shadow-lg dark:hover:shadow-green-500/10">
+                    <div class="absolute top-0 right-0 p-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <span class="material-icons-round text-secondary text-2xl">dns</span>
+                    </div>
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 dark:bg-green-900/20 flex items-center justify-center mb-4 text-green-600 dark:text-green-400">
+                                <span class="material-icons-round text-3xl">api</span>
+                            </div>
+                            <h3 class="text-2xl font-display italic mb-1">Backend</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 font-mono">Node.js + Express</p>
+                        </div>
+                        <ul
+                            class="mt-6 space-y-2 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-gray-800 pt-4">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-green-500"></span>RESTful APIs</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-green-500"></span>Middleware Integration</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-green-500"></span>High Performance</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:border-emerald-500/50 transition-all duration-300 hover:shadow-lg dark:hover:shadow-emerald-500/10">
+                    <div class="absolute top-0 right-0 p-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <span class="material-icons-round text-emerald-500 text-2xl">storage</span>
+                    </div>
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-emerald-100 dark:bg-emerald-900/20 flex items-center justify-center mb-4 text-emerald-600 dark:text-emerald-400">
+                                <span class="material-icons-round text-3xl">schema</span>
+                            </div>
+                            <h3 class="text-2xl font-display italic mb-1">Database</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 font-mono">MongoDB</p>
+                        </div>
+                        <ul
+                            class="mt-6 space-y-2 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-gray-800 pt-4">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Flexible Schema</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Scalable Collections</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>High Availability</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:border-purple-500/50 transition-all duration-300 hover:shadow-lg dark:hover:shadow-purple-500/10">
+                    <div class="absolute top-0 right-0 p-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <span class="material-icons-round text-purple-500 text-2xl">psychology</span>
+                    </div>
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-purple-100 dark:bg-purple-900/20 flex items-center justify-center mb-4 text-purple-600 dark:text-purple-400">
+                                <span class="material-icons-round text-3xl">auto_awesome</span>
+                            </div>
+                            <h3 class="text-2xl font-display italic mb-1">AI Intelligence</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 font-mono">Groq API</p>
+                        </div>
+                        <ul
+                            class="mt-6 space-y-2 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-gray-800 pt-4">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-purple-500"></span>Sentiment Analysis</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-purple-500"></span>Fast Inference</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-purple-500"></span>Context Awareness</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:border-orange-500/50 transition-all duration-300 hover:shadow-lg dark:hover:shadow-orange-500/10">
+                    <div class="absolute top-0 right-0 p-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <span class="material-icons-round text-orange-500 text-2xl">handyman</span>
+                    </div>
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-orange-100 dark:bg-orange-900/20 flex items-center justify-center mb-4 text-orange-600 dark:text-orange-400">
+                                <span class="material-icons-round text-3xl">build_circle</span>
+                            </div>
+                            <h3 class="text-2xl font-display italic mb-1">Tools</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 font-mono">Recharts, jsPDF, GitHub</p>
+                        </div>
+                        <ul
+                            class="mt-6 space-y-2 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-gray-800 pt-4">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-orange-500"></span>Data Visualization</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-orange-500"></span>Document Generation</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-orange-500"></span>Version Control</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:border-gray-400/50 transition-all duration-300 hover:shadow-lg dark:hover:shadow-white/5">
+                    <div class="absolute top-0 right-0 p-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <span class="material-icons-round text-gray-500 dark:text-gray-300 text-2xl">cloud_upload</span>
+                    </div>
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-gray-200 dark:bg-gray-800 flex items-center justify-center mb-4 text-gray-700 dark:text-gray-300">
+                                <span class="material-icons-round text-3xl">rocket_launch</span>
+                            </div>
+                            <h3 class="text-2xl font-display italic mb-1">Deployment</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400 font-mono">Vercel + Cloud Atlas</p>
+                        </div>
+                        <ul
+                            class="mt-6 space-y-2 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-gray-800 pt-4">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-gray-500 dark:bg-white"></span>Global CDN</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-gray-500 dark:bg-white"></span>Serverless
+                                Functions</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-gray-500 dark:bg-white"></span>Auto-Scaling</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer
+        class="w-full py-8 px-8 flex justify-between items-end border-t border-gray-200 dark:border-gray-800/50 mt-12 bg-surface-light/50 dark:bg-background-dark/50 backdrop-blur-sm z-10">
+        <div class="text-xs tracking-widest text-gray-400 uppercase">
+            © 2026 FeedTrack Analytics Group
+        </div>
+        <div class="flex items-center gap-6 text-gray-400">
+            <span
+                class="material-icons-round hover:text-primary cursor-pointer text-sm transition-colors">security</span>
+            <span
+                class="material-icons-round hover:text-primary cursor-pointer text-sm transition-colors">language</span>
+            <span
+                class="material-icons-round hover:text-primary cursor-pointer text-sm transition-colors">help_outline</span>
+        </div>
+    </footer>
+    <script>
+        // Check for dark mode preference
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        } else {
+            // Default to dark for this specific "dark mode" design prompt, 
+            // but respect system preference if explicit. 
+            // Given the prompt asks for "A sleek desktop presentation slide in dark mode", 
+            // we force dark initially if no strong preference against it.
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body>
+
+</html>
