@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FeedTrack PPT: Staff Management Slide 7</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-light": "#F5F5F5",
+                        "background-dark": "#121212",
+                        "card-dark": "#1A1A1A",
+                        "card-border": "#333333",
+                        "accent-purple": "#4F3267",
+                        "accent-green": "#2E7D32",
+                        "accent-red": "#C62828",
+                        "text-muted": "#888888",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        "2xl": "1rem",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans antialiased h-screen overflow-hidden selection:bg-white selection:text-black">
+    <div
+        class="relative w-full h-full flex flex-col p-8 md:p-12 lg:p-16 bg-gradient-to-br from-gray-100 to-gray-200 dark:from-[#0f0f0f] dark:to-[#1a1625] transition-colors duration-300">
+        <div
+            class="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-900/10 dark:bg-purple-900/20 blur-[100px] rounded-full pointer-events-none">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-indigo-900/10 dark:bg-indigo-900/20 blur-[100px] rounded-full pointer-events-none">
+        </div>
+
+
+        <main class="flex-1 grid grid-cols-12 gap-8 lg:gap-16 items-center z-10">
+            <div class="col-span-12 lg:col-span-4 flex flex-col justify-center space-y-8">
+                <div>
+                    <div
+                        class="inline-block px-3 py-1 mb-6 border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-[10px] tracking-widest uppercase font-semibold rounded">
+                        Staff Management
+                    </div>
+                    <h1
+                        class="font-display italic text-6xl lg:text-7xl leading-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400">
+                        Staff<br />Portal
+                    </h1>
+                    <p class="text-lg text-text-muted leading-relaxed max-w-md">
+                        Turning institutional feedback into actionable intelligence. Analyze trends, prioritize issues,
+                        and drive meaningful change.
+                    </p>
+                </div>
+                <div class="space-y-6 mt-4">
+                    <div class="flex gap-4 group">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-card-dark border border-card-border flex items-center justify-center shrink-0 group-hover:border-emerald-500/50 transition-colors">
+                            <span class="material-icons-outlined text-emerald-300">insights</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-lg mb-1 group-hover:text-emerald-300 transition-colors">
+                                Real-time Analytics</h3>
+                            <p class="text-sm text-text-muted leading-relaxed">
+                                Visualize sentiment shifts and feedback volume instantly with dynamic dashboards
+                                tailored to your department.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-card-dark border border-card-border flex items-center justify-center shrink-0 group-hover:border-emerald-500/50 transition-colors">
+                            <span class="material-icons-outlined text-emerald-300">move_to_inbox</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-lg mb-1 group-hover:text-emerald-300 transition-colors">
+                                Intelligent Inbox</h3>
+                            <p class="text-sm text-text-muted leading-relaxed">
+                                AI-prioritized feedback ensures critical issues are flagged immediately, separating
+                                signal from noise.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 group">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-card-dark border border-card-border flex items-center justify-center shrink-0 group-hover:border-emerald-500/50 transition-colors">
+                            <span class="material-icons-outlined text-emerald-300">picture_as_pdf</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-lg mb-1 group-hover:text-emerald-300 transition-colors">
+                                Executive Reporting</h3>
+                            <p class="text-sm text-text-muted leading-relaxed">
+                                Generate comprehensive PDF summaries and trend analysis reports for institutional
+                                stakeholders with one click.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-span-12 lg:col-span-8 relative h-full flex items-center justify-center perspective-1000">
+                <div
+                    class="absolute w-[600px] h-[600px] bg-gradient-to-tr from-emerald-900/10 to-transparent rounded-full blur-3xl -z-10">
+                </div>
+                <div
+                    class="relative w-[90%] shadow-[0_20px_50px_-12px_rgba(0,0,0,0.7)] rounded-xl border border-card-border bg-[#0D0D0D] z-20 overflow-hidden transform hover:scale-[1.01] transition duration-700">
+                    <div class="h-10 border-b border-white/5 bg-[#141414] flex items-center px-4 justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="flex space-x-1.5">
+                                <div class="w-2.5 h-2.5 rounded-full bg-red-500/80"></div>
+                                <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
+                                <div class="w-2.5 h-2.5 rounded-full bg-green-500/80"></div>
+                            </div>
+                            <div class="h-4 w-[1px] bg-white/10 mx-2"></div>
+                            <div class="flex bg-black/40 rounded-full p-0.5 border border-white/5">
+                                <div
+                                    class="px-3 py-0.5 text-[8px] font-bold bg-white text-black rounded-full uppercase tracking-wider">
+                                    System</div>
+                                <div
+                                    class="px-3 py-0.5 text-[8px] text-gray-500 font-bold rounded-full uppercase tracking-wider">
+                                    Individual</div>
+                            </div>
+                        </div>
+                        <div
+                            class="text-[9px] font-bold text-gray-600 uppercase tracking-widest flex items-center gap-2">
+                            Unified Management Hub <span class="text-gray-700">/</span> Staff Portal
+                            <span class="material-icons-outlined text-sm text-gray-500 ml-2">settings</span>
+                        </div>
+                    </div>
+                    <div class="flex h-[480px]">
+                        <div class="flex-1 p-6 border-r border-white/5 bg-[#0D0D0D]">
+                            <div class="flex justify-between items-end mb-8">
+                                <div>
+                                    <h1 class="font-display italic text-4xl mb-1 text-gray-100">Management</h1>
+                                    <div class="flex gap-6 mt-4">
+                                        <div>
+                                            <div
+                                                class="text-[9px] font-bold text-gray-500 tracking-widest uppercase mb-1">
+                                                Total Feedback</div>
+                                            <div class="flex items-baseline gap-2">
+                                                <span class="text-2xl font-display italic">4</span>
+                                                <span
+                                                    class="text-[9px] text-emerald-400 bg-emerald-900/20 px-1 rounded">+12%</span>
+                                            </div>
+                                        </div>
+                                        <div class="h-8 w-[1px] bg-white/10"></div>
+                                        <div>
+                                            <div
+                                                class="text-[9px] font-bold text-gray-500 tracking-widest uppercase mb-1">
+                                                Sentiment Mix</div>
+                                            <div class="flex items-baseline gap-3 text-xs">
+                                                <div><span class="text-lg font-display text-white">25%</span> <span
+                                                        class="text-[8px] text-gray-500 uppercase">Positive</span></div>
+                                                <div><span class="text-lg font-display text-white">50%</span> <span
+                                                        class="text-[8px] text-gray-500 uppercase">Negative</span></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-right flex flex-col items-end">
+                                    <div
+                                        class="flex items-center gap-1 text-[8px] text-emerald-500 uppercase tracking-wider font-bold mb-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                        Live Monitoring Active
+                                    </div>
+                                    <div
+                                        class="text-[10px] text-gray-400 flex items-center gap-2 bg-white/5 px-2 py-1 rounded border border-white/5 cursor-pointer hover:bg-white/10 transition">
+                                        <span class="material-icons-outlined text-emerald-400 text-sm">bar_chart</span>
+                                        Click to view Detailed Analytics
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="font-display italic text-xl mb-4 text-gray-300">Feedback Inbox</h3>
+                            <div
+                                class="grid grid-cols-12 gap-2 text-[8px] font-bold text-gray-600 uppercase tracking-widest border-b border-white/5 pb-2 mb-2">
+                                <div class="col-span-2">Timestamp</div>
+                                <div class="col-span-3">Category</div>
+                                <div class="col-span-2">Status</div>
+                                <div class="col-span-2">Severity</div>
+                                <div class="col-span-3 text-right">Emotion</div>
+                            </div>
+                            <div class="group border-b border-white/5 pb-4 mb-4">
+                                <div
+                                    class="grid grid-cols-12 gap-2 items-center text-xs text-gray-400 py-2 cursor-pointer hover:bg-white/5 rounded px-1 transition-colors">
+                                    <div class="col-span-2 text-[10px]">Jan 13, 14:20</div>
+                                    <div class="col-span-3 text-white font-medium">Academic</div>
+                                    <div class="col-span-2"><span
+                                            class="bg-gray-800 text-gray-400 border border-gray-700 text-[8px] px-1.5 py-0.5 rounded uppercase font-bold">Analyzed</span>
+                                    </div>
+                                    <div class="col-span-2 flex items-center gap-1.5">
+                                        <div class="w-1.5 h-1.5 rounded-full bg-orange-500"></div> <span
+                                            class="text-[10px]">Med</span>
+                                    </div>
+                                    <div class="col-span-3 text-right flex items-center justify-end gap-2">Negative
+                                        <span class="material-icons-outlined text-xs">expand_less</span>
+                                    </div>
+                                </div>
+                                <div class="bg-[#111] mt-1 p-3 rounded border border-white/5 relative overflow-hidden">
+                                    <div class="absolute left-0 top-0 bottom-0 w-0.5 bg-orange-500"></div>
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div>
+                                            <div
+                                                class="text-[8px] font-bold text-gray-600 uppercase tracking-widest mb-1">
+                                                Raw Feedback Source</div>
+                                            <p class="text-xs text-gray-300 italic font-serif">"they are teaching very
+                                                bad"</p>
+                                        </div>
+                                        <div>
+                                            <div
+                                                class="text-[8px] font-bold text-orange-400 uppercase tracking-widest mb-1 flex items-center gap-1">
+                                                <span class="material-icons-outlined text-[10px]">auto_awesome</span>
+                                                Neural Analysis
+                                            </div>
+                                            <div class="bg-purple-900/10 border border-purple-500/20 p-2 rounded">
+                                                <p class="text-[10px] text-gray-300">The student is dissatisfied with
+                                                    the teaching quality.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="grid grid-cols-2 gap-4 mt-3">
+                                        <div class="bg-white/5 p-2 rounded">
+                                            <div
+                                                class="text-[8px] font-bold text-gray-500 uppercase tracking-widest mb-1">
+                                                Key Action</div>
+                                            <div class="text-[10px] font-medium text-white">Review &amp; Escalate</div>
+                                        </div>
+                                        <div class="bg-white/5 p-2 rounded">
+                                            <div
+                                                class="text-[8px] font-bold text-gray-500 uppercase tracking-widest mb-1">
+                                                Impact Score</div>
+                                            <div class="text-[10px] font-medium text-white">Moderate</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="grid grid-cols-12 gap-2 items-center text-xs text-gray-400 py-2 border-b border-white/5 cursor-pointer hover:bg-white/5 rounded px-1 transition-colors">
+                                <div class="col-span-2 text-[10px]">Jan 12, 13:25</div>
+                                <div class="col-span-3 text-white font-medium">Other</div>
+                                <div class="col-span-2"><span
+                                        class="bg-gray-800 text-gray-400 border border-gray-700 text-[8px] px-1.5 py-0.5 rounded uppercase font-bold">Analyzed</span>
+                                </div>
+                                <div class="col-span-2 flex items-center gap-1.5">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-green-500"></div> <span
+                                        class="text-[10px]">Low</span>
+                                </div>
+                                <div class="col-span-3 text-right flex items-center justify-end gap-2">Neutral <span
+                                        class="material-icons-outlined text-xs">expand_more</span></div>
+                            </div>
+                            <div
+                                class="grid grid-cols-12 gap-2 items-center text-xs text-gray-400 py-2 border-b border-white/5 cursor-pointer hover:bg-white/5 rounded px-1 transition-colors">
+                                <div class="col-span-2 text-[10px]">Jan 12, 13:17</div>
+                                <div class="col-span-3 text-white font-medium">Academic</div>
+                                <div class="col-span-2"><span
+                                        class="bg-gray-800 text-gray-400 border border-gray-700 text-[8px] px-1.5 py-0.5 rounded uppercase font-bold">Analyzed</span>
+                                </div>
+                                <div class="col-span-2 flex items-center gap-1.5">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-orange-500"></div> <span
+                                        class="text-[10px]">Med</span>
+                                </div>
+                                <div class="col-span-3 text-right flex items-center justify-end gap-2">Negative <span
+                                        class="material-icons-outlined text-xs">expand_more</span></div>
+                            </div>
+                        </div>
+                        <div class="w-[280px] bg-[#0A0A0A] p-6 flex flex-col gap-6">
+                            <div>
+                                <div class="flex justify-between items-center mb-4">
+                                    <div class="text-[9px] font-bold text-gray-500 tracking-widest uppercase">Urgent
+                                        Alerts</div>
+                                    <span class="bg-red-600 text-white text-[8px] px-1.5 py-0.5 rounded font-bold">0
+                                        NEW</span>
+                                </div>
+                                <div class="text-[10px] text-gray-500 italic">No urgent alerts detected.</div>
+                            </div>
+                            <div class="border-t border-white/5 pt-6">
+                                <div class="text-[9px] font-bold text-gray-500 tracking-widest uppercase mb-4">Action
+                                    Tracking</div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between group">
+                                        <div>
+                                            <div class="text-[10px] font-bold text-gray-300 mb-0.5">Update Housing
+                                                Protocol</div>
+                                            <div class="text-[8px] text-gray-600">AI-Suggested / High Priority</div>
+                                        </div>
+                                        <div
+                                            class="w-8 h-4 bg-emerald-900/50 rounded-full relative cursor-pointer border border-emerald-500/30">
+                                            <div
+                                                class="w-4 h-4 bg-emerald-500 rounded-full absolute right-0 top-0 transform scale-75">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center justify-between group">
+                                        <div>
+                                            <div class="text-[10px] font-bold text-gray-300 mb-0.5">Staff Sensitivity
+                                                Training</div>
+                                            <div class="text-[8px] text-gray-600">AI-Suggested / Medium Priority</div>
+                                        </div>
+                                        <div
+                                            class="w-8 h-4 bg-gray-800 rounded-full relative cursor-pointer border border-gray-700">
+                                            <div
+                                                class="w-4 h-4 bg-gray-500 rounded-full absolute left-0 top-0 transform scale-75">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="border-t border-white/5 pt-6 mt-auto">
+                                <div class="text-[9px] font-bold text-gray-500 tracking-widest uppercase mb-4">Export
+                                    &amp; Reports</div>
+                                <div class="space-y-2">
+                                    <button
+                                        class="w-full flex items-center justify-between bg-[#151515] hover:bg-[#1a1a1a] border border-white/5 p-2 rounded text-[9px] text-gray-300 transition-colors">
+                                        <span class="flex items-center gap-2"><span
+                                                class="material-icons-outlined text-xs">download</span> MONTHLY
+                                            SUMMARY</span>
+                                        <span class="text-gray-600 text-[8px]">PDF</span>
+                                    </button>
+                                    <button
+                                        class="w-full flex items-center justify-between bg-[#151515] hover:bg-[#1a1a1a] border border-white/5 p-2 rounded text-[9px] text-gray-300 transition-colors">
+                                        <span class="flex items-center gap-2"><span
+                                                class="material-icons-outlined text-xs">analytics</span> TREND
+                                            ANALYSIS</span>
+                                        <span class="text-gray-600 text-[8px]">CSV</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+    <script>
+        // Just ensuring dark mode class is active for this dark-themed design request
+        document.documentElement.classList.add('dark');
+    </script>
+</body>
+
+</html>
