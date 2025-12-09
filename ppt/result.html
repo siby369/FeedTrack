@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FeedTrack PPT: Security &amp; Results</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-light": "#F5F5F5",
+                        "background-dark": "#0A0A0A",
+                        "surface-dark": "#141414",
+                        "surface-accent": "#1C1C1C",
+                        "accent-purple": "#8B5CF6",
+                        "accent-green": "#10B981",
+                        "text-muted": "#6B7280",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "4px",
+                        lg: "8px",
+                    },
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-background-dark text-gray-100;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-screen flex flex-col selection:bg-accent-purple/30">
+    <header class="w-full py-6 px-10 flex justify-between items-center border-b border-white/5">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-white rounded-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-black text-xl font-bold">query_stats</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight uppercase">FeedTrack</span>
+        </div>
+        <div class="text-[10px] font-medium tracking-[0.2em] text-text-muted uppercase">
+            2026 Feedback System / Version 1.0.0
+        </div>
+    </header>
+    <main class="flex-grow flex items-center justify-center p-8 lg:p-20 relative overflow-hidden">
+        <div
+            class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-accent-purple/5 blur-[120px] rounded-full pointer-events-none">
+        </div>
+        <div
+            class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-accent-green/5 blur-[120px] rounded-full pointer-events-none">
+        </div>
+        <div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-12 gap-16 items-start relative z-10">
+            <div class="lg:col-span-5 flex flex-col space-y-10">
+                <div>
+                    <span
+                        class="inline-block py-1 px-3 border border-accent-purple/30 bg-accent-purple/5 text-accent-purple text-[10px] tracking-widest uppercase font-semibold mb-6 rounded-sm">
+                        Architecture &amp; Compliance
+                    </span>
+                    <h1 class="font-display italic text-6xl text-white mb-8">
+                        Security
+                    </h1>
+                    <p class="text-lg text-gray-400 leading-relaxed max-w-md font-light">
+                        FeedTrack is built on a foundation of rigorous data protection standards, ensuring institutional
+                        integrity and student anonymity.
+                    </p>
+                </div>
+                <div class="space-y-4">
+                    <div
+                        class="bg-surface-dark border border-white/5 p-6 hover:border-accent-purple/40 transition-colors duration-300">
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="mt-1 flex-shrink-0 w-10 h-10 flex items-center justify-center bg-accent-purple/10 rounded-sm text-accent-purple">
+                                <span class="material-symbols-outlined">lock</span>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">JWT &amp;
+                                    Session Management</h3>
+                                <p class="text-sm text-gray-500 leading-relaxed">Stateless authentication using JSON Web
+                                    Tokens ensures secure, scalable session handling.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-surface-dark border border-white/5 p-6 hover:border-accent-purple/40 transition-colors duration-300">
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="mt-1 flex-shrink-0 w-10 h-10 flex items-center justify-center bg-accent-purple/10 rounded-sm text-accent-purple">
+                                <span class="material-symbols-outlined">key</span>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">Bcrypt
+                                    Hashing</h3>
+                                <p class="text-sm text-gray-500 leading-relaxed">Industry-standard salt rounds for
+                                    password hashing. Credentials are never stored in plain text.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-surface-dark border border-white/5 p-6 hover:border-accent-purple/40 transition-colors duration-300">
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="mt-1 flex-shrink-0 w-10 h-10 flex items-center justify-center bg-accent-purple/10 rounded-sm text-accent-purple">
+                                <span class="material-symbols-outlined">admin_panel_settings</span>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">RBAC
+                                    (Role-Based Access)</h3>
+                                <p class="text-sm text-gray-500 leading-relaxed">Strict separation between 'Student' and
+                                    'Staff' privileges prevents unauthorized data access.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 lg:pl-16 flex flex-col space-y-10 border-l border-white/5">
+                <div>
+                    <span
+                        class="inline-block py-1 px-3 border border-accent-green/30 bg-accent-green/5 text-accent-green text-[10px] tracking-widest uppercase font-semibold mb-6 rounded-sm">
+                        Performance Metrics
+                    </span>
+                    <h1 class="font-display italic text-6xl text-white mb-8">
+                        Results
+                    </h1>
+                    <p class="text-lg text-gray-400 leading-relaxed max-w-xl font-light">
+                        Deploying FeedTrack transforms feedback loops into actionable intelligence, driving measurable
+                        improvements in campus life.
+                    </p>
+                </div>
+                <div class="bg-surface-accent border border-white/10 rounded-sm p-10 shadow-2xl relative group">
+                    <div class="absolute top-0 right-0 p-4 opacity-20">
+                        <span class="material-symbols-outlined text-6xl text-accent-green">insights</span>
+                    </div>
+                    <h2
+                        class="text-xs uppercase tracking-[0.3em] text-accent-green font-bold mb-10 border-b border-accent-green/20 pb-4">
+                        Key Strategic Benefits</h2>
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-6 group/item">
+                            <div
+                                class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-accent-green group-hover/item:bg-accent-green group-hover/item:text-black transition-all duration-300">
+                                <span class="material-symbols-outlined">bolt</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-medium text-white">Faster response to concerns</h4>
+                                <p class="text-sm text-gray-500">Accelerated resolution workflows reduce friction
+                                    between administration and students.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6 group/item">
+                            <div
+                                class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-accent-green group-hover/item:bg-accent-green group-hover/item:text-black transition-all duration-300">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-medium text-white">Improved transparency</h4>
+                                <p class="text-sm text-gray-500">Real-time status tracking builds trust within the
+                                    campus community.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6 group/item">
+                            <div
+                                class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-accent-green group-hover/item:bg-accent-green group-hover/item:text-black transition-all duration-300">
+                                <span class="material-symbols-outlined">auto_fix_high</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-medium text-white">Reduced manual effort</h4>
+                                <p class="text-sm text-gray-500">Automated categorization and routing saves hundreds of
+                                    administrative hours.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6 group/item">
+                            <div
+                                class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-accent-green group-hover/item:bg-accent-green group-hover/item:text-black transition-all duration-300">
+                                <span class="material-symbols-outlined">balance</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-medium text-white">Data-driven governance</h4>
+                                <p class="text-sm text-gray-500">Evidence-based policy making powered by aggregate
+                                    sentiment analysis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 text-[10px] uppercase tracking-widest text-text-muted mt-4">
+                    <span class="material-symbols-outlined text-sm text-accent-green">verified_user</span>
+                    <span>System audits performed quarterly by external security partners</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer
+        class="w-full py-8 px-10 flex justify-between items-center text-[10px] uppercase tracking-[0.2em] text-text-muted border-t border-white/5">
+        <div>
+            Institutional Intelligence &amp; Student Sentiment Tracking
+        </div>
+        <div class="flex items-center gap-8">
+            <div class="flex gap-4">
+                <span
+                    class="material-symbols-outlined text-lg hover:text-white cursor-pointer transition-colors">public</span>
+                <span
+                    class="material-symbols-outlined text-lg hover:text-white cursor-pointer transition-colors">security</span>
+                <span
+                    class="material-symbols-outlined text-lg hover:text-white cursor-pointer transition-colors">help</span>
+            </div>
+            <div class="font-medium">
+                <span class="text-white">09</span> / 12
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
