@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FeedTrack - AI &amp; Backend Logic</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-light": "#F3F4F6",
+                        "background-dark": "#0F0F0F",
+                        "card-dark": "#161616",
+                        "card-border": "#2A2A2A",
+                        "accent-purple": "#7C3AED",
+                        "accent-green": "#10B981",
+                        "text-muted": "#888888",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        display: ["Playfair Display", "serif"],
+                        mono: ["Fira Code", "monospace"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Fira+Code:wght@400;500&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 min-h-screen font-sans overflow-hidden flex flex-col transition-colors duration-300">
+    <header class="w-full px-8 py-6 flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-white text-black flex items-center justify-center rounded-sm">
+                <span class="material-icons text-lg">insights</span>
+            </div>
+            <span class="font-bold tracking-widest text-lg uppercase">FeedTrack</span>
+        </div>
+        <div class="text-xs tracking-widest text-text-muted uppercase">
+            Technical Architecture / AI &amp; Backend
+        </div>
+    </header>
+    <main class="flex-grow flex flex-col justify-center px-8 lg:px-20 relative">
+        <div
+            class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-indigo-900/10 via-transparent to-transparent pointer-events-none">
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 w-full max-w-7xl mx-auto h-full items-center">
+            <div class="lg:col-span-5 flex flex-col justify-center space-y-8">
+                <div>
+                    <div
+                        class="inline-block px-3 py-1 mb-6 border border-card-border rounded-sm text-xs font-mono text-accent-purple tracking-widest bg-card-dark/50">
+                        SYSTEM INTELLIGENCE
+                    </div>
+                    <h1 class="font-display italic text-6xl lg:text-7xl mb-6 leading-tight">
+                        Neural <br />Processing
+                    </h1>
+                    <p class="text-text-muted text-lg leading-relaxed font-light">
+                        Leveraging <strong class="text-white font-medium">Gorq</strong>, the backend autonomously
+                        processes unstructured feedback. Our pipeline handles sentiment classification, entity
+                        extraction, and urgency scoring in real-time before data persistence.
+                    </p>
+                </div>
+                <div class="space-y-6 mt-8 border-l border-card-border pl-8 relative">
+                    <div class="relative">
+                        <span class="absolute -left-[37px] top-1 w-3 h-3 rounded-full bg-accent-purple"></span>
+                        <h3 class="text-lg font-medium mb-1">Input Ingestion</h3>
+                        <p class="text-sm text-text-muted">Raw student feedback is sanitized and queued.</p>
+                    </div>
+                    <div class="relative">
+                        <span class="absolute -left-[37px] top-1 w-3 h-3 rounded-full bg-gray-600"></span>
+                        <h3 class="text-lg font-medium mb-1">Gorq Analysis</h3>
+                        <p class="text-sm text-text-muted">Contextual understanding determines sentiment &amp; urgency.
+                        </p>
+                    </div>
+                    <div class="relative">
+                        <span class="absolute -left-[37px] top-1 w-3 h-3 rounded-full bg-gray-600"></span>
+                        <h3 class="text-lg font-medium mb-1">Vector Storage</h3>
+                        <p class="text-sm text-text-muted">Structured insights are stored for analytical querying.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 relative">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-tr from-accent-purple/10 to-transparent rounded-lg blur-2xl">
+                </div>
+                <div class="bg-card-dark border border-card-border rounded-lg shadow-2xl overflow-hidden relative z-10">
+                    <div class="flex items-center justify-between px-4 py-3 bg-[#111] border-b border-card-border">
+                        <div class="flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                        </div>
+                        <div class="text-xs text-text-muted font-mono">api_routes.ts — server</div>
+                    </div>
+                    <div class="p-6 font-mono text-sm leading-relaxed overflow-x-auto">
+                        <div class="text-gray-500 mb-4"></div>
+                        <div class="mb-6">
+                            <span class="text-accent-purple">const</span> <span
+                                class="text-yellow-200">AuthRoutes</span> = {<br />
+                              <span class="text-blue-300">POST</span> <span
+                                class="text-green-300">"/api/auth/signup"</span>: <span class="text-gray-400">//
+                                Register new student/staff</span><br />
+                              <span class="text-blue-300">POST</span> <span
+                                class="text-green-300">"/api/auth/login"</span>: <span class="text-gray-400">// JWT
+                                Token generation</span><br />
+                            };
+                        </div>
+                        <div class="mb-6 p-3 bg-[#1a1a1a] border border-accent-purple/30 rounded">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-accent-purple">async function</span> <span
+                                        class="text-blue-400">processFeedback</span>(payload) {<br />
+                                      <span class="text-gray-400">// 1. Call Generative Model</span><br />
+                                      <span class="text-accent-purple">const</span> analysis = <span
+                                        class="text-accent-purple">await</span> gorq.<span
+                                        class="text-yellow-200">analyze</span>(payload.text);<br />
+                                    <br />
+                                      <span class="text-gray-400">// 2. Categorize &amp; Store</span><br />
+                                      <span class="text-accent-purple">return</span> db.<span
+                                        class="text-yellow-200">feedback</span>.create({<br />
+                                        ...payload,<br />
+                                        sentiment: analysis.sentiment,<br />
+                                        tags: analysis.tags<br />
+                                      });<br />
+                                    }
+                                </div>
+                                <span
+                                    class="material-icons text-accent-purple text-opacity-50 text-xl animate-pulse">memory</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-accent-purple">const</span> <span
+                                class="text-yellow-200">AnalyticsRoutes</span> = {<br />
+                              <span class="text-blue-300">GET</span> <span
+                                class="text-green-300">"/api/analytics/trend"</span>: <span class="text-gray-400">//
+                                Aggregated sentiment over time</span><br />
+                              <span class="text-blue-300">GET</span> <span
+                                class="text-green-300">"/api/analytics/urgent"</span>: <span class="text-gray-400">//
+                                Priority &gt; High queue</span><br />
+                            };
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute -right-6 top-20 bg-card-dark border border-card-border p-4 rounded shadow-xl backdrop-blur-md hidden lg:block animate-bounce"
+                    style="animation-duration: 3s;">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="material-icons text-green-400 text-sm">check_circle</span>
+                        <span class="text-xs font-mono text-gray-400 uppercase">System Status</span>
+                    </div>
+                    <div class="text-sm font-semibold">API Latency: <span class="text-green-400">42ms</span></div>
+                    <div class="text-xs text-text-muted mt-1">Gorq Model: Active</div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="w-full px-8 py-6 flex justify-between items-end z-10">
+        <div class="text-[10px] tracking-widest text-text-muted uppercase">
+            © 2026 FeedTrack Analytics Group
+        </div>
+        <div class="flex items-center gap-4">
+            <div class="h-[1px] w-12 bg-card-border"></div>
+            <span class="font-mono text-xs text-text-muted">08 / 12</span>
+        </div>
+    </footer>
+    <script>
+        document.documentElement.classList.add('dark');
+    </script>
+
+</body>
+
+</html>
