@@ -16,12 +16,12 @@ A powerful **Student Feedback Analytics** platform designed to collect, analyze,
 
 ## Features
 
-- 📊 **Interactive Analytics**: Visualise feedback data with dynamic charts using Recharts.
-- 🤖 **AI-Powered Insights**: Integrated Google GenAI for summarizing feedback and detecting trends.
-- 📝 **Report Generation**: Export comprehensive analytics reports to standard formats like PDF.
-- 🔒 **Secure Authentication**: Robust user management with JWT and Bcrypt authentication.
-- 📱 **Responsive Design**: optimized for seamless usage across all devices.
-- ⚡ **Fast & Modern**: Built with Vite and React for high performance.
+- **Interactive Analytics**: Visualise feedback data with dynamic charts using Recharts.
+- **AI-Powered Insights**: Integrated Google GenAI for summarizing feedback and detecting trends.
+- **Report Generation**: Export comprehensive analytics reports to standard formats like PDF.
+- **Secure Authentication**: Robust user management with JWT and Bcrypt authentication.
+- **Responsive Design**: optimized for seamless usage across all devices.
+- **Fast & Modern**: Built with Vite and React for high performance.
 
 ## Tech Stack
 
